@@ -1,7 +1,7 @@
 /*
  * File Name        : LogicalAndDivisibility.c
  * Description      : Checks whether an integer is divisible by both 3 and 5 using modulo (%) and logical AND (&&).
- * Author           : Pranav Dhawale
+ * Author           : Atharv Jadhav
  * Input            : Integer number
  * Output           : Confirmation of whether the number is divisible by both 3 and 5.
  * Algorithm        : Evaluate ((iNo % 3) == 0) && ((iNo % 5) == 0).
