@@ -1,7 +1,7 @@
 /*
  * File Name        : RelationalLogicalTriangleCheck.c
  * Description      : Validates whether three side lengths form a triangle using compound relational (>) and logical (&&) operators.
- * Author           : Pranav Dhawale
+ * Author           : Atharv Jadhav
  * Input            : Three non-negative integer side lengths
  * Output           : Valid Triangle or Invalid Triangle.
  * Algorithm        : Verify triangle inequality: (a + b > c) && (a + c > b) && (b + c > a).
