@@ -1,7 +1,7 @@
 /*
  * File Name        : LogicalOrVowelCheck.c
  * Description      : Checks whether an input character is a lowercase vowel using the logical OR (||) operator.
- * Author           : Pranav Dhawale
+ * Author           : Atharv Jadhav
  * Input            : Single character
  * Output           : Character is vowel or Character is not vowel.
  * Algorithm        : Compare input against 'a', 'e', 'i', 'o', 'u' via ||.
